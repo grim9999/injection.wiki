@@ -13,4 +13,4 @@
 > C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\bin\Hostx86\x86
 * アセンブルコマンドは以下
 * /c はリンクしないという意味。 /Foは出力先、/Ziはシンボリックでバック情報を追加するという意味
-> >ml /c /Fo "C:\Users\emQsa\source\repos\shellcode1\Dll_sample\hook.obj" /Zi "C:\Users\emQsa\source\repos\shellcode1\Dll_sample\hook.asm"
+> >ml /c /Fo "C:\Users\UserName\source\repos\shellcode1\Dll_sample\hook.obj" /Zi "C:\Users\UserName\source\repos\shellcode1\Dll_sample\hook.asm"
