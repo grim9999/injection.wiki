@@ -14,3 +14,11 @@
 * アセンブルコマンドは以下
 * /c はリンクしないという意味。 /Foは出力先、/Ziはシンボリックでバック情報を追加するという意味
 > >ml /c /Fo "C:\Users\UserName\source\repos\shellcode1\Dll_sample\hook.obj" /Zi "C:\Users\UserName\source\repos\shellcode1\Dll_sample\hook.asm"
+1. DLLコードからアセンブラコードを呼び出す
+* DLL内にアセンブラで定義した関数呼び出しを記述する
+> extern "C" unsigned int __stdcall TestProc(unsigned int dwValue);
+* 以下で関数を呼び出す
+> unsigned int dwReturn = TestProc(dwValue);
+1. アセンブラのオブジェクトファイルをリンクする
+> DLLプロジェクトのプロパティから 構成プロパティ>リンカー>入力>追加の依存ファイル にオブジェクトファイル(hook.obj)のパスを追加する
+1. この状態でデバッグ実行するとDLLとアセンブラを一緒にデバッグできる
