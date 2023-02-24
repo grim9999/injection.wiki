@@ -1,4 +1,11 @@
 ## VisualStudioでDLLのデバッグ
+* DLLソースコードのみではVisualStudioでデバッグできないので、DLLを呼び出すexeファイルを指定する
+* コマンドにDLLをロードするexeファイルのパスを指定する
+* コマンド引数にデバッグするDLLファイルのパスを指定する
+![image](https://user-images.githubusercontent.com/110430286/221109896-435cff76-ae07-435b-8948-5c78ece63210.png)
+* DLLをロードするexeは、事前にビルドしておく
+* DLLをロードするexeのコードは以下の形で良い
+![image](https://user-images.githubusercontent.com/110430286/221110417-09f8f09f-69d4-4995-982c-b19f19dd33e4.png)
 
 
 
